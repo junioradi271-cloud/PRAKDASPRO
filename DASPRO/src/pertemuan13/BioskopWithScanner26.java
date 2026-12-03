@@ -34,7 +34,7 @@ public class BioskopWithScanner26 {
                             kolom < 1 || kolom > 2) {
                             System.out.println("Nomor baris atau kolom tidak tersedia!");
                             System.out.println("Silakan masukkan kembali.");
-                        } 
+                        }
                         else if (penonton[baris-1][kolom-1] != null) {
                             System.out.println("Kursi sudah terisi penonton lain!");
                             System.out.println("Silakan pilih kursi lainnya.");
@@ -60,7 +60,13 @@ public class BioskopWithScanner26 {
 
                 for (int i = 0; i < penonton.length; i++) {
                     for (int j = 0; j < penonton[i].length; j++) {
-                        System.out.print(penonton[i][j] + "\t");
+
+                        if (penonton[i][j] == null) {
+                            System.out.print("***\t");
+                        } else {
+                            System.out.print(penonton[i][j] + "\t");
+                        }
+
                     }
                     System.out.println();
                 }
