@@ -10,7 +10,7 @@ public class Numbers26 {
         MyNumbers[2] = new int[1];
 
         for (int i = 0; i < MyNumbers.length; i++) {
-            System.out.println(Arrays.toString(MyNumbers));
+            System.out.println(Arrays.deepToString(MyNumbers));
         }
     }
 
