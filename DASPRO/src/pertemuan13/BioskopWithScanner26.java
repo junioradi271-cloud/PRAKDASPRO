@@ -34,14 +34,21 @@ public class BioskopWithScanner26 {
                             kolom < 1 || kolom > 2) {
                             System.out.println("Nomor baris atau kolom tidak tersedia!");
                             System.out.println("Silakan masukkan kembali.");
+                        } 
+                        else if (penonton[baris-1][kolom-1] != null) {
+                            System.out.println("Kursi sudah terisi penonton lain!");
+                            System.out.println("Silakan pilih kursi lainnya.");
                         }
 
                     } while (baris < 1 || baris > 4 ||
-                             kolom < 1 || kolom > 2);
+                             kolom < 1 || kolom > 2 ||
+                             penonton[baris-1][kolom-1] != null);
 
                     sc.nextLine();
 
                     penonton[baris-1][kolom-1] = Nama;
+
+                    System.out.println("Data penonton berhasil disimpan!");
 
                     System.out.print("Input penonton lainnya? (Y/N): ");
                     Pilihan = sc.nextLine();
