@@ -14,19 +14,12 @@ public class HitungBalok26 {
         System.out.println("Masukkan Tinggi: ");
         t = sc.nextInt();
 
-        L = hitungLuas(p, l);
+        L = p* l;
         System.out.println("Luas persegi panjang adalah " + L);
-        vol = hitungVolume(t, p, l);
+        vol = p* l* t;
         System.out.println("Volume Balok adalah: " + vol);
 
         sc.close();
     }
-    static int hitungLuas(int pjg, int lb) {
-        int Luas = pjg * lb;
-        return Luas;
-    }
-    static int hitungVolume(int tinggi, int a, int b) {
-        int volume = hitungLuas(a, b) * tinggi;
-        return volume;
-    }
+
 }
